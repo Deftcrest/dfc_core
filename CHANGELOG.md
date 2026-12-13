@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Fixed garbled version separators, menu arrows and punctuation in the Odoo Apps listing. Pricing and functionality are unchanged.
+
 ## 0.1.2
 
 - Share spreadsheet readers, GTIN checks and import permissions between Deftcrest apps.

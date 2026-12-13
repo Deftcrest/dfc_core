@@ -1,8 +1,6 @@
 **Free · LGPL-3**
 
-- Share spreadsheet readers, GTIN checks and import permissions between Deftcrest apps.
-- Detect invalid check digits before padding and preserve mixed-width identifiers.
-- Replace Excel formulas and error cells with verified values before importing.
+- Fixed garbled version separators, menu arrows and punctuation in the Odoo Apps listing. Pricing and functionality are unchanged.
 
 Download one module ZIP for your Odoo series. The automatic source archives contain release metadata. Verify the module ZIP against SHA256SUMS.txt. SOURCES.txt lists the precise commits.
 
