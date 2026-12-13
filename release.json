@@ -1,0 +1,11 @@
+{
+  "module": "dfc_core",
+  "name": "Deftcrest Core",
+  "license": "LGPL-3",
+  "version": "0.1.2",
+  "commits": {
+    "18.0": "90e7eb3c3f722a67295bc638034df49ba8af82cf",
+    "19.0": "6b367ddf68032fac50848ea12d578cfc1837815d",
+    "20.0": "d3f726318c8e5ddf25d757c8448be5413c7a7256"
+  }
+}
