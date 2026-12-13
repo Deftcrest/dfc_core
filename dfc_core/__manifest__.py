@@ -1,7 +1,7 @@
 {
     "name": "Deftcrest Core",
     "summary": "Shared import permissions, CSV and Excel readers, GTIN checks and batch progress for Deftcrest add-ons",
-    "version": "20.0.0.1.4",  # rewritten per Odoo version by tools/build_release.py
+    "version": "20.0.0.1.5",  # rewritten per Odoo version by tools/build_release.py
     "category": "Warehouse",
     "author": "Deftcrest",
     "website": "https://deftcrest.com",
@@ -10,5 +10,5 @@
     "data": [
         "security/dfc_security.xml",
     ],
-    "images": ["static/description/banner.png"],
+    "images": ["static/description/banner.gif", "static/description/banner.png"],
 }
