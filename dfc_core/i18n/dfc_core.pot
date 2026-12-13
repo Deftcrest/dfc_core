@@ -1,0 +1,127 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dfc_core
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 08:01+0000\n"
+"PO-Revision-Date: 2026-12-13 08:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: dfc_core
+#: model:ir.module.module,description:base.module_dfc_core
+msgid ""
+"===============\n"
+"Deftcrest Core\n"
+"===============\n"
+"\n"
+"Shared foundation for Deftcrest apps: the \"Deftcrest: Import Manager\" group, spreadsheet readers and GS1 barcode helpers. Installed automatically as a dependency; adds no menus.\n"
+"\n"
+"Supported versions: Odoo 18.0, 19.0, 20.0 (Community and Enterprise). Not available on Odoo Online.\n"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__chunk_size
+msgid "Chunk Size"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.module.module,shortdesc:base.module_dfc_core
+msgid "Deftcrest Core"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model,name:dfc_core.model_dfc_batch_mixin
+msgid "Deftcrest batch job"
+msgstr ""
+
+#. module: dfc_core
+#: model:res.groups,name:dfc_core.group_import_manager
+msgid "Deftcrest: Import Manager"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__done
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__done
+msgid "Done"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__draft
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__error_message
+msgid "Error Message"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__failed
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__failed
+msgid "Failed"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__id
+msgid "ID"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__parsed
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__parsed
+msgid "Parsed"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__previewed
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__previewed
+msgid "Previewed"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__processed_rows
+msgid "Processed Rows"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__rolled_back
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__rolled_back
+msgid "Rolled back"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__running
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__running
+msgid "Running"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.module.module,summary:base.module_dfc_core
+msgid ""
+"Shared import permissions, CSV and Excel readers, GTIN checks and batch "
+"progress for Deftcrest add-ons"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__state
+msgid "State"
+msgstr ""
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__total_rows
+msgid "Total Rows"
+msgstr ""

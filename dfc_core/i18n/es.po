@@ -1,0 +1,135 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dfc_core
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 08:01+0000\n"
+"PO-Revision-Date: 2026-12-13 08:01+0000\n"
+"Last-Translator: Deftcrest\n"
+"Language-Team: es\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: dfc_core
+#: model:ir.module.module,description:base.module_dfc_core
+msgid ""
+"===============\n"
+"Deftcrest Core\n"
+"===============\n"
+"\n"
+"Shared foundation for Deftcrest apps: the \"Deftcrest: Import Manager\" group, spreadsheet readers and GS1 barcode helpers. Installed automatically as a dependency; adds no menus.\n"
+"\n"
+"Supported versions: Odoo 18.0, 19.0, 20.0 (Community and Enterprise). Not available on Odoo Online.\n"
+msgstr ""
+"===============\n"
+"Deftcrest Core\n"
+"===============\n"
+"\n"
+"Permisos de importación, lectura de CSV y Excel, validación de GTIN y progreso de lotes para módulos Deftcrest\n"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__chunk_size
+msgid "Chunk Size"
+msgstr "Tamaño del bloque"
+
+#. module: dfc_core
+#: model:ir.module.module,shortdesc:base.module_dfc_core
+msgid "Deftcrest Core"
+msgstr "Deftcrest Core"
+
+#. module: dfc_core
+#: model:ir.model,name:dfc_core.model_dfc_batch_mixin
+msgid "Deftcrest batch job"
+msgstr "Proceso por lotes de Deftcrest"
+
+#. module: dfc_core
+#: model:res.groups,name:dfc_core.group_import_manager
+msgid "Deftcrest: Import Manager"
+msgstr "Deftcrest: responsable de importaciones"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__done
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__done
+msgid "Done"
+msgstr "Finalizado"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__draft
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__error_message
+msgid "Error Message"
+msgstr "Mensaje de error"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__failed
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__failed
+msgid "Failed"
+msgstr "Fallido"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__id
+msgid "ID"
+msgstr "ID"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__parsed
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__parsed
+msgid "Parsed"
+msgstr "Analizado"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__previewed
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__previewed
+msgid "Previewed"
+msgstr "Vista previa generada"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__processed_rows
+msgid "Processed Rows"
+msgstr "Filas procesadas"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__rolled_back
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__rolled_back
+msgid "Rolled back"
+msgstr "Revertido"
+
+#. module: dfc_core
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_batch_mixin__state__running
+#: model:ir.model.fields.selection,name:dfc_core.selection__dfc_upsert_batch__state__running
+msgid "Running"
+msgstr "En curso"
+
+#. module: dfc_core
+#: model:ir.module.module,summary:base.module_dfc_core
+msgid ""
+"Shared import permissions, CSV and Excel readers, GTIN checks and batch "
+"progress for Deftcrest add-ons"
+msgstr ""
+"Permisos de importación, lectura de CSV y Excel, validación de GTIN y "
+"progreso de lotes para módulos Deftcrest"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__state
+msgid "State"
+msgstr "Estado"
+
+#. module: dfc_core
+#: model:ir.model.fields,field_description:dfc_core.field_dfc_batch_mixin__total_rows
+msgid "Total Rows"
+msgstr "Total de filas"
