@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Kept minimal on purpose: res.groups category/privilege fields differ between 18, 19 and 20. -->
+    <record id="group_import_manager" model="res.groups">
+        <field name="name">Deftcrest: Import Manager</field>
+    </record>
+</odoo>
