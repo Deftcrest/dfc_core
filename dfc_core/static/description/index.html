@@ -1,13 +1,13 @@
 <section class="container" style="max-width:1000px;margin:0 auto;color:#16283D;font-family:'Segoe UI',Arial,sans-serif;font-size:17px">
 <div style="background-color:#102138;padding:36px 30px;border-radius:12px;margin-bottom:28px">
-<p style="color:#A7EBDD;font-weight:bold;font-size:14px">DEFTCREST CORE &nbsp; / &nbsp; ODOO 18 · 19 · 20</p>
+<p style="color:#A7EBDD;font-weight:bold;font-size:14px">DEFTCREST CORE &nbsp; / &nbsp; ODOO 18 &#183; 19 &#183; 20</p>
 <h1 style="font-size:34px;font-weight:700;color:#FFFFFF;margin:12px 0">Manage access to Deftcrest import tools</h1>
 <p style="color:#DBE8F7;font-size:19px;margin:0">Use one Import Manager group across your product file checks and bulk updates. Core also supplies the spreadsheet readers and barcode checks used by both workflows.</p>
 </div>
 <h2 style="margin:32px 0 12px;color:#145A73;font-weight:700;font-size:24px">When do I need Core?</h2>
 <p>Install Excel Barcode Sanitizer or Bulk Product Upsert and Odoo installs Core as a dependency when its files are available. Core has no separate launcher. Administrators can verify the installation in Apps by clearing the Apps filter and searching for <b>dfc_core</b>.</p>
 <h2 style="margin:32px 0 12px;color:#145A73;font-weight:700;font-size:24px">1. Check the Import Manager group</h2>
-<p>As an administrator, enable developer mode. Open <b>Settings → Users &amp; Companies → Groups</b> and search for <b>Deftcrest: Import Manager</b>. Check the Users tab and inherited membership before granting access.</p>
+<p>As an administrator, enable developer mode. Open <b>Settings &#8594; Users &amp; Companies &#8594; Groups</b> and search for <b>Deftcrest: Import Manager</b>. Check the Users tab and inherited membership before granting access.</p>
 <figure style="margin:20px 0 26px">
 <img class="img-fluid" src="import-manager-users.png" alt="Users of the Deftcrest Import Manager group in Odoo 20" style="width:100%;height:auto;border:1px solid #CFDDE8;border-radius:8px"/>
 <figcaption style="font-size:15px;color:#425875;margin-top:8px">The example database has one administrator. Assign access only to the staff responsible for imports.</figcaption>
@@ -22,7 +22,7 @@
 <h2 style="margin:32px 0 12px;color:#145A73;font-weight:700;font-size:24px">Shared services for developers</h2>
 <p>The <code>dfc.batch.mixin</code> abstract model provides states, row counters and progress. The shared library reads CSV and the first Excel worksheet, checks GTIN digits and compares values. Binary helpers handle differences between Odoo versions.</p>
 <h2 style="margin:32px 0 12px;color:#145A73;font-weight:700;font-size:24px">Frequently asked questions</h2>
-<p><b>Why is there no Core icon in Inventory?</b><br/>The installed business add-ons provide the actions. Check their installation status and the user’s inventory permissions.</p>
+<p><b>Why is there no Core icon in Inventory?</b><br/>The installed business add-ons provide the actions. Check their installation status and the user&#8217;s inventory permissions.</p>
 <p><b>Can I remove Core independently?</b><br/>Review dependent modules first. Back up the database and test removal in a copy before accepting any dependent uninstallations.</p>
 <h2 style="margin:32px 0 12px;color:#145A73;font-weight:700;font-size:24px">Installation and compatibility</h2>
 <p><b>Dependencies</b> &nbsp; Base and Product<br/><b>License</b> &nbsp; LGPL-3<br/>Choose the release for your Odoo major version. Community 18, 19 and 20 have been tested. The screenshots show Community 20 with sample records. Verify Enterprise configurations in staging. Use Odoo.sh or a self-hosted installation with custom add-ons.</p>
