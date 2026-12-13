@@ -1,6 +1,6 @@
 # Deftcrest Core
 
-**Free · LGPL-3 · v0.1.3**
+**Free · LGPL-3 · v0.1.4**
 
 Shared import permissions, CSV and Excel readers, GTIN checks and batch progress for Deftcrest add-ons
 
